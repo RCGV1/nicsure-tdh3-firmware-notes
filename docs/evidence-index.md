@@ -7,16 +7,21 @@ This repository is based on NicTUI commit:
 ## Protocol Sources
 
 - [Protocol constants](https://github.com/RCGV1/NicTUI/blob/7ec01e961a92310d427bbe7b7883e78a4dfe0b40/src/protocol/types.rs#L3-L23)
+- [Table models](https://github.com/RCGV1/NicTUI/blob/7ec01e961a92310d427bbe7b7883e78a4dfe0b40/src/protocol/types.rs#L33-L100)
 - [Settings block model](https://github.com/RCGV1/NicTUI/blob/7ec01e961a92310d427bbe7b7883e78a4dfe0b40/src/protocol/types.rs#L147-L203)
 - [Handshake](https://github.com/RCGV1/NicTUI/blob/7ec01e961a92310d427bbe7b7883e78a4dfe0b40/src/protocol/radio.rs#L430-L444)
 - [Read block](https://github.com/RCGV1/NicTUI/blob/7ec01e961a92310d427bbe7b7883e78a4dfe0b40/src/protocol/radio.rs#L619-L665)
 - [Write block](https://github.com/RCGV1/NicTUI/blob/7ec01e961a92310d427bbe7b7883e78a4dfe0b40/src/protocol/radio.rs#L763-L790)
+- [Channel record parser](https://github.com/RCGV1/NicTUI/blob/7ec01e961a92310d427bbe7b7883e78a4dfe0b40/src/protocol/radio.rs#L806-L973)
+- [Band, scan, DTMF, and group-label parsers](https://github.com/RCGV1/NicTUI/blob/7ec01e961a92310d427bbe7b7883e78a4dfe0b40/src/protocol/radio.rs#L1361-L1608)
 - [PVOJH live mode](https://github.com/RCGV1/NicTUI/blob/7ec01e961a92310d427bbe7b7883e78a4dfe0b40/src/protocol/radio.rs#L667-L760)
+- [Bootloader flashing](https://github.com/RCGV1/NicTUI/blob/7ec01e961a92310d427bbe7b7883e78a4dfe0b40/src/device.rs#L928-L1048)
 
 ## Device Sources
 
 - [Memory region constants](https://github.com/RCGV1/NicTUI/blob/7ec01e961a92310d427bbe7b7883e78a4dfe0b40/src/device.rs#L30-L52)
 - [Firmware detection](https://github.com/RCGV1/NicTUI/blob/7ec01e961a92310d427bbe7b7883e78a4dfe0b40/src/device.rs#L1428-L1461)
+- [Channel file import/export](https://github.com/RCGV1/NicTUI/blob/7ec01e961a92310d427bbe7b7883e78a4dfe0b40/src/channel_file.rs)
 
 ## BLE Sources
 

@@ -15,6 +15,9 @@ TIDRADIO or NicSure. It is an interoperability reference for app developers.
 - USB serial programming transport.
 - Native BLE programming transport.
 - Codeplug and settings layout facts that NicTUI currently uses.
+- Channel, scan preset, band plan, DTMF, and group-label record layouts.
+- Public file formats for backups and channel import/export.
+- Bootloader flashing transaction facts used by NicTUI.
 - Live/PVOJH mode behavior and guardrails.
 - Remote telemetry and experimental remote-control findings.
 - Safe app-builder workflows for backup, validation, write, and verification.
@@ -37,6 +40,9 @@ TIDRADIO or NicSure. It is an interoperability reference for app developers.
 - [Serial Protocol](docs/serial-protocol.md)
 - [BLE Transport](docs/ble-transport.md)
 - [Memory Map](docs/memory-map.md)
+- [Codeplug Records](docs/codeplug-records.md)
+- [File Formats](docs/file-formats.md)
+- [Firmware Flashing](docs/firmware-flashing.md)
 - [Remote Telemetry and Control](docs/remote-telemetry-control.md)
 - [Building Your Own App](docs/app-builder-guide.md)
 - [Safety and Compliance](docs/safety-and-compliance.md)

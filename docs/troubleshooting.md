@@ -50,3 +50,15 @@ until a key command produces a decoded state delta.
 
 Do not continue writing. Re-read the affected blocks and compare with the packed
 bytes your app intended to write. Restore from backup if needed.
+
+## Firmware Flash Does Not Start
+
+Likely causes:
+
+- radio is not in bootloader mode
+- wrong serial port selected
+- another tool has the serial port open
+- firmware image exceeds the supported size after 32-byte rounding
+
+The normal programming handshake is not used for flashing. Flashing waits for
+bootloader `0xA5` bytes at 115200 baud.

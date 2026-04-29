@@ -22,6 +22,9 @@ Source:
 | Full 8 KiB backup | Supported | Supported | Normal block reads use 256 blocks of 32 bytes. |
 | Channel read/write | Supported | Supported | Use channel endianness inference before packing writes. |
 | Settings read/write | Supported | Supported | Use settings magic to classify firmware. |
+| Raw codeplug backup/restore | Supported | Supported | Backup files are raw 8 KiB EEPROM images. |
+| CSV/JSON channel import/export | Supported | Supported | File parsing happens host-side before block writes. |
+| Firmware flashing | USB bootloader only | Not documented over BLE | Uses a separate 115200 baud bootloader flow. |
 | Live/PVOJH block access | Experimental | Experimental | Some builds route the opener into remote parsing. |
 | Remote telemetry | Partially decoded | Partially decoded | Battery/status/display packets can be observed. |
 | Remote control | Unconfirmed by default | Unconfirmed by default | Require decoded state-delta evidence per target/build. |

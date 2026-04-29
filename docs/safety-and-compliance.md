@@ -47,6 +47,7 @@ Firmware flashing should be a separate, explicit workflow. A good app should:
 - tell the user how to enter bootloader/recovery mode
 - avoid mixing firmware flashing with routine settings edits
 - never flash as an automatic side effect of another operation
+- tell the user to power-cycle the radio after a completed flash
 
 ## Disclaimers
 

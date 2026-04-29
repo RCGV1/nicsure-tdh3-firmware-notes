@@ -9,8 +9,10 @@ This guide describes a conservative app architecture for TD-H3/NicSure support.
 | Transport | USB serial and BLE byte streams. |
 | Protocol | Handshake, block reads/writes, checksums, firmware probe. |
 | Codeplug | Parse and pack channels/settings/records. |
+| File Formats | Import/export CSV, JSON, and raw 8 KiB backups. |
 | Safety | Backup, validation, dry-run, write confirmation, readback verify. |
 | UI | Device selection, progress, warnings, recoverable errors. |
+| Flashing | Optional bootloader flow, isolated from normal programming. |
 | Remote Lab | Optional telemetry/probe console, clearly marked experimental. |
 
 ## Transport Interface
