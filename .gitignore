@@ -1,0 +1,10 @@
+.DS_Store
+.live-debug/
+.ui-captures/
+*.nfw
+*.bin
+*.log
+doctor-artifacts/
+channels.json
+settings.json
+channels.csv
